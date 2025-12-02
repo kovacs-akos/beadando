@@ -1,0 +1,11 @@
+Készítő: Kovács Ákos
+Működő weboldal URL: (ide kerül majd a GitHub Pages URL vagy 'local' ha nincs)
+Téma (rövid leírás): Helyi kirándulóhelyek bemutatása, képekkel és tervezést segítő eszközökkel.
+Saját JavaScript kódok és helyük:
+ - js/app.js: Költségkalkulátor — számolja az üzemanyag szükségletet és költséget, személyenkénti részt.
+ - js/validation.js: A contact.html űrlap egyedi JS validációja (név, e-mail, telefon, résztvevők, dátum, útvonal, hozzájárulás).
+ - js/lightbox.js: Galéria lightbox működése.
+ - js/main.js: Kis segédfüggvények (mobil navigáció).
+Használt egyedi font: Inter (Google Fonts, link a <head>-ben).
+Külső források / segítség:
+ - Google Fonts — Inter: https://fonts.google.com/

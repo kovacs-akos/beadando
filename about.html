@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kovács Ákos">
+  <meta name="description" content="Rólunk oldal — a projekt célja és rövid bemutató">
+  <title>Rólunk — Kirándulóhelyek</title>
+  <link rel="icon" href="favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Kirándulóhelyek</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="about.html">Rólunk</a></li>
+          <li><a href="gallery.html">Galéria</a></li>
+          <li><a href="tools.html">Költségkalkulátor</a></li>
+          <li><a href="contact.html">Kapcsolat</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Rólunk</h1>
+    <p>Ez a projekt egy egyéni beadandó mintapéldája: cél a reszponzív webdesign és a natív JavaScript használatának bemutatása egy helyi kirándulóhelyeket bemutató honlap keretében.</p>
+
+    <section class="card">
+      <h2>Mi ez és miért készült?</h2>
+      <p>A weboldal célja, hogy gyakorlati példát adjon modern CSS-eszközök (Flexbox, Grid, media query-k) és natív JavaScript alkalmazására. A téma nem megosztó: helyi túraútvonalak, galéria és tervezést segítő eszközök szerepelnek.</p>
+    </section>
+
+    <section class="card">
+      <h2>Mit tartalmaz a projekt?</h2>
+      <ul>
+        <li><strong>Oldalak:</strong> Főoldal, Rólunk, Galéria, Eszközök (kalkulátor), Kapcsolat (űrlap).</li>
+        <li><strong>Interaktív elemek:</strong> Képnagyító (lightbox), költségkalkulátor, űrlapvalidáció JavaScript-tel.</li>
+        <li><strong>Fájlok:</strong> a források rendezve vannak `css/`, `js/`, `img/` mappákba; a projekt gyökérében megtalálható az `olvassel.txt` és `README.md`.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Technológiák & megvalósítás</h2>
+      <p>A projektet HTML5, egy külső CSS fájl (`css/styles.css`) és natív JavaScript (`js/` mappa) használatával készítettem. A reszponzív elrendezést Grid és Flexbox alapokon, valamint media query-kkel oldottam meg. Fontosabb megvalósítások:</p>
+      <ul>
+        <li>Reszponzív navigáció és rácsok</li>
+        <li>Galéria lightbox: `js/lightbox.js` — kattintással nyit, nyilakkal és ESC-sel zárható</li>
+        <li>Költségkalkulátor: `js/app.js` — üzemanyagkalkuláció személyenként</li>
+        <li>Űrlapvalidáció: `js/validation.js` — legalább 5 mező egyedi ellenőrzése</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Saját interaktív program</h2>
+      <p>A projekt saját, nem validációs jellegű programja a <strong>költségkalkulátor</strong> (helye: <code>tools.html</code>, kód: <code>js/app.js</code>). Bemenő adatok: távolság, fogyasztás, üzemanyagár, utazók száma — eredmény: liter, teljes költség és személyenkénti rész.</p>
+    </section>
+
+    <section class="card">
+      <h2>Helyi futtatás</h2>
+      <p>Egyszerűen nyisd meg az <code>index.html</code>-t a böngésződben. Ha szerverre van szükséged (például modulokhoz vagy fetch teszthez), a legegyszerűbb egy Python HTTP szerver:</p>
+      <pre><code>cd "c:\Users\kovak\OneDrive\Asztali gép\it alapok\beadando"
+python -m http.server 8000
+# majd: http://localhost:8000</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>Dokumentáció és források</h2>
+      <p>A projekt gyökérkönyvtárában található <code>olvassel.txt</code> tartalmazza a készítő nevét, a weboldal URL-jét (ha publikálva), a saját JavaScript fájlok helyét és rövid leírását, valamint a használt külső forrásokat (pl. Google Fonts).</p>
+    </section>
+
+    <section class="card">
+      <h2>Kapcsolat</h2>
+      <p>Ha kérdésed van a projekttel kapcsolatban, használd a <a href="contact.html">Kapcsolat</a> oldalt.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Kovács Ákos</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

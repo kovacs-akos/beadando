@@ -1,0 +1,36 @@
+/* Main stylesheet (refined) */
+:root{--accent:#2b8a72;--muted:#666;--bg:#f6f7f8;--max-width:1100px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#222}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.site-header{background:white;border-bottom:1px solid #eee}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+.nav-toggle{display:none}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.main-nav a{text-decoration:none;color:inherit;padding:.35rem .45rem;border-radius:6px}
+.hero{padding:2rem 0;text-align:center}
+.hero h1{margin:.3rem 0;font-size:clamp(1.6rem,3.2vw,2.4rem);line-height:1.05;color:#12322a}
+.btn{padding:.6rem 1rem;border-radius:8px;background:var(--accent);color:white;text-decoration:none;border:0;cursor:pointer}
+.btn.outline{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:white;padding:1rem;border-radius:10px;box-shadow:0 6px 22px rgba(16,24,32,0.06);margin:1rem 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.gallery-grid figure{margin:0;border-radius:8px;overflow:hidden;background:white}
+.gallery-grid img{width:100%;height:160px;object-fit:cover;display:block;transition:transform .25s ease,filter .25s ease}
+.gallery-grid figcaption{padding:.5rem;font-size:.95rem;color:var(--muted);text-align:center}
+.gallery-grid figure:hover img{transform:scale(1.03);filter:contrast(1.02)}
+.hidden{display:none}
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted)}
+/* Lightbox */
+.lightbox{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.8);z-index:1000;padding:1rem}
+.lightbox.hidden{display:none}
+.lightbox .lb-content{width:clamp(300px,95vw,1100px);max-height:90vh;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.lightbox img{width:100%;height:auto;max-height:90vh;object-fit:contain;border-radius:8px;display:block}
+.lightbox .caption{color:#fff;margin-top:.5rem}
+.lightbox .controls{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;padding:0 1rem}
+.lightbox button{background:rgba(0,0,0,0.45);border:0;color:white;padding:.55rem;border-radius:8px;cursor:pointer}
+.lightbox .close{position:absolute;right:8px;top:8px;background:transparent;border:0;color:white;font-size:1.4rem}
+@media (max-width:700px){.main-nav{position:absolute;left:0;right:0;top:60px;background:white;border-top:1px solid #eee;padding:1rem;display:none}.main-nav[aria-hidden="false"]{display:block}.main-nav ul{flex-direction:column}.nav-toggle{display:inline-block}}
+@media (min-width:700px){.container{padding:2rem}}
+@media (min-width:900px){form#contact-form, form#calc-form{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;align-items:start}form#contact-form textarea{grid-column:span 2}form#contact-form .checkbox{grid-column:span 2}form#calc-form button{grid-column:span 2;justify-self:start}}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kovács Ákos">
+  <meta name="description" content="Galéria — képek a kirándulóhelyekről">
+  <title>Galéria — Kirándulóhelyek</title>
+  <link rel="icon" href="favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Kirándulóhelyek</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="about.html">Rólunk</a></li>
+          <li><a href="gallery.html">Galéria</a></li>
+          <li><a href="tools.html">Költségkalkulátor</a></li>
+          <li><a href="contact.html">Kapcsolat</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Galéria</h1>
+    <p>Itt egy egyszerű, responsív rácsban jelennek meg a képek.</p>
+    <section class="gallery-grid">
+      <figure data-index="0"><img src="img/photo1.jpg" alt="Kilátó"><figcaption>Kilátó</figcaption></figure>
+      <figure data-index="1"><img src="img/photo2.jpg" alt="Tanösvény"><figcaption>Tanösvény</figcaption></figure>
+      <figure data-index="2"><img src="img/photo3.jpg" alt="Erdei út"><figcaption>Erdei út</figcaption></figure>
+      <figure data-index="3"><img src="img/photo4.jpeg" alt="Tópart"><figcaption>Tópart</figcaption></figure>
+    </section>
+
+    <!-- Lightbox container -->
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true" role="dialog" aria-label="Kép megtekintése">
+      <div class="lb-content">
+        <button class="close" id="lb-close" aria-label="Bezárás">✕</button>
+        <div class="controls">
+          <button id="lb-prev" aria-label="Előző">◀</button>
+          <button id="lb-next" aria-label="Következő">▶</button>
+        </div>
+        <img id="lb-image" src="" alt="">
+        <div class="caption" id="lb-caption"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Kovács Ákos</p>
+    </div>
+  </footer>
+  <script src="js/lightbox.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
